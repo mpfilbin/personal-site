@@ -1,0 +1,262 @@
+[
+  {
+    "slug": "bear-creek",
+    "name": "Bear Creek Lake Park",
+    "area": "Lakewood",
+    "points": 358,
+    "distanceMiles": 4.81,
+    "elevationGainFt": 191,
+    "elevationLossFt": 192,
+    "highPointFt": 5743,
+    "lowPointFt": 5555,
+    "loop": true,
+    "center": [
+      39.65152,
+      -105.16451
+    ],
+    "start": [
+      39.65302,
+      -105.18336
+    ]
+  },
+  {
+    "slug": "belmar-loop",
+    "name": "Belmar Loop",
+    "area": "Lakewood",
+    "points": 6074,
+    "distanceMiles": 9.81,
+    "elevationGainFt": 367,
+    "elevationLossFt": 367,
+    "highPointFt": 5713,
+    "lowPointFt": 5469,
+    "loop": true,
+    "center": [
+      39.69461,
+      -105.10131
+    ],
+    "start": [
+      39.70441,
+      -105.10491
+    ]
+  },
+  {
+    "slug": "buffalo-loop",
+    "name": "Buffalo Loop",
+    "area": "Conifer",
+    "points": 189,
+    "distanceMiles": 3.73,
+    "elevationGainFt": null,
+    "elevationLossFt": null,
+    "highPointFt": null,
+    "lowPointFt": null,
+    "loop": true,
+    "center": [
+      39.70403,
+      -105.29699
+    ],
+    "start": [
+      39.71111,
+      -105.30151
+    ]
+  },
+  {
+    "slug": "chatfield",
+    "name": "Chatfield Reservoir Inner Loop",
+    "area": null,
+    "points": 7279,
+    "distanceMiles": 11.4,
+    "elevationGainFt": 494,
+    "elevationLossFt": 501,
+    "highPointFt": 5545,
+    "lowPointFt": 5426,
+    "loop": true,
+    "center": [
+      39.54055,
+      -105.064
+    ],
+    "start": [
+      39.54015,
+      -105.05799
+    ]
+  },
+  {
+    "slug": "elk-meadows-inner",
+    "name": "Elk Meadows Inner Loop",
+    "area": "Evergreen",
+    "points": 4935,
+    "distanceMiles": 7.36,
+    "elevationGainFt": 765,
+    "elevationLossFt": 762,
+    "highPointFt": 8088,
+    "lowPointFt": 7564,
+    "loop": true,
+    "center": [
+      39.67003,
+      -105.36862
+    ],
+    "start": [
+      39.66344,
+      -105.35893
+    ]
+  },
+  {
+    "slug": "elk-meadows-outer",
+    "name": "Elk Meadows Outer Loop",
+    "area": "Evergreen",
+    "points": 8171,
+    "distanceMiles": 10.72,
+    "elevationGainFt": 1858,
+    "elevationLossFt": 1844,
+    "highPointFt": 9244,
+    "lowPointFt": 7558,
+    "loop": true,
+    "center": [
+      39.67003,
+      -105.3746
+    ],
+    "start": [
+      39.66343,
+      -105.35894
+    ]
+  },
+  {
+    "slug": "fehringer-ranch",
+    "name": "Fehringer Ranch Open Space",
+    "area": "Littleton",
+    "points": 5906,
+    "distanceMiles": 10.26,
+    "elevationGainFt": 187,
+    "elevationLossFt": 190,
+    "highPointFt": 5623,
+    "lowPointFt": 5547,
+    "loop": true,
+    "center": [
+      39.64306,
+      -105.11906
+    ],
+    "start": [
+      39.64324,
+      -105.11263
+    ]
+  },
+  {
+    "slug": "flying-j",
+    "name": "Flying J Ranch",
+    "area": "Evergreen",
+    "points": 7030,
+    "distanceMiles": 10.36,
+    "elevationGainFt": 1067,
+    "elevationLossFt": 1066,
+    "highPointFt": 8390,
+    "lowPointFt": 8031,
+    "loop": true,
+    "center": [
+      39.54301,
+      -105.32324
+    ],
+    "start": [
+      39.54501,
+      -105.32277
+    ]
+  },
+  {
+    "slug": "golden-leaf",
+    "name": "Golden Leaf Half Marathon",
+    "area": null,
+    "points": 2089,
+    "distanceMiles": 13.31,
+    "elevationGainFt": 1594,
+    "elevationLossFt": 2303,
+    "highPointFt": 9503,
+    "lowPointFt": 7920,
+    "loop": false,
+    "center": [
+      39.19457,
+      -106.89751
+    ],
+    "start": [
+      39.20527,
+      -106.95258
+    ]
+  },
+  {
+    "slug": "green-mountain",
+    "name": "Green Mountain",
+    "area": "Golden",
+    "points": 4930,
+    "distanceMiles": 7.01,
+    "elevationGainFt": 1100,
+    "elevationLossFt": 1093,
+    "highPointFt": 6835,
+    "lowPointFt": 6051,
+    "loop": true,
+    "center": [
+      39.69266,
+      -105.17223
+    ],
+    "start": [
+      39.69615,
+      -105.19186
+    ]
+  },
+  {
+    "slug": "highline-east",
+    "name": "Highline Canal East",
+    "area": null,
+    "points": 8461,
+    "distanceMiles": 13.21,
+    "elevationGainFt": 70,
+    "elevationLossFt": 69,
+    "highPointFt": 5527,
+    "lowPointFt": 5488,
+    "loop": true,
+    "center": [
+      39.58839,
+      -104.9883
+    ],
+    "start": [
+      39.57238,
+      -105.01033
+    ]
+  },
+  {
+    "slug": "highline-west",
+    "name": "Highline Canal West",
+    "area": null,
+    "points": 8291,
+    "distanceMiles": 13.19,
+    "elevationGainFt": 59,
+    "elevationLossFt": 69,
+    "highPointFt": 5549,
+    "lowPointFt": 5513,
+    "loop": true,
+    "center": [
+      39.50814,
+      -105.06374
+    ],
+    "start": [
+      39.48692,
+      -105.09038
+    ]
+  },
+  {
+    "slug": "mount-falcon",
+    "name": "Mount Falcon",
+    "area": "Morrison",
+    "points": 825,
+    "distanceMiles": 7.43,
+    "elevationGainFt": 1851,
+    "elevationLossFt": 1850,
+    "highPointFt": 7648,
+    "lowPointFt": 5999,
+    "loop": true,
+    "center": [
+      39.64161,
+      -105.21177
+    ],
+    "start": [
+      39.64678,
+      -105.19658
+    ]
+  }
+]

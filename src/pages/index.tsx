@@ -107,7 +107,7 @@ export default function Home(): ReactNode {
               <h2 id="running-heading">Beyond the code</h2>
               <p>
                 When I'm not at a keyboard I'm usually running the trails and open spaces around Colorado.
-                I keep a log of my favorite routes, with maps, from the{' '}
+                I keep a log of my <Link to="/running">favorite routes</Link>, with distances and maps, from the{' '}
                 <Link to="/running/routes/golden-leaf">Golden Leaf Half Marathon</Link> to the{' '}
                 <Link to="/running/routes/green-mountain">Green Mountain</Link> loops.
               </p>

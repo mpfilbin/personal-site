@@ -2,12 +2,15 @@
 description: "Interactive map and GPS track of Buffalo Loop (Conifer), one of my favorite running routes in Colorado."
 ---
 import {RouteMap} from "../../../components/RouteMap";
+import RouteStats from "../../../components/RouteStats";
 
 # Buffalo Loop (Conifer)
+
+<RouteStats slug="buffalo-loop" />
 
 <RouteMap
     routeURL='https://storage16f278.blob.core.windows.net/routes/Buffalo%20Loop.gpx'
     dimensions={{height: "500px", width: "100%"}}
-    center={[39.185209, -106.894203]}
-    zoom={12}
+    center={[39.70403, -105.29699]}
+    zoom={13}
 />

@@ -1,0 +1,4 @@
+.stats { display: flex; flex-wrap: wrap; gap: 1rem 2.5rem; margin: 0 0 1.25rem; padding: 0; }
+.stat { margin: 0; }
+.stat dt { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--ifm-color-emphasis-700); }
+.stat dd { margin: 0; font-size: 1.25rem; font-weight: 600; }

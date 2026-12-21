@@ -140,6 +140,10 @@ const config: Config = {
                     position: 'left', // or 'right'
                     items: [
                         {
+                            label: 'All routes',
+                            to: '/running',
+                        },
+                        {
                             label: 'Golden Leaf Half Marathon',
                             to: '/running/routes/golden-leaf',
                         },
