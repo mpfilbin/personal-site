@@ -34,7 +34,8 @@ jobs:
 
       # The preview site must stay out of search indexes.
       - name: Block indexing of preview
-        run: printf 'User-agent: *\nDisallow: /\n' > build/robots.txt
+        run: |
+          printf 'User-agent: *\nDisallow: /\n' > build/robots.txt
 
       - name: Azure login
         uses: azure/login@v2
