@@ -31,4 +31,4 @@ Example:
 ```
 
 Then run `npm run books:covers` to download covers for any new ISBNs into `static/img/books/`.
-While the list is empty, the page is hidden from the navbar and the sitemap, and marked `noindex`.
+While the list is empty, the page is left out of the sitemap and marked `noindex` (it stays in the navbar).

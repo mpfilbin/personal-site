@@ -3,7 +3,7 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import books from './src/data/books.json';
 
-// The bookshelf stays out of the navbar and sitemap until there are books on it.
+// The bookshelf stays out of the sitemap (and is marked noindex) until there are books on it.
 const hasBooks = books.length > 0;
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
@@ -139,7 +139,7 @@ const config: Config = {
                 {to: '/about', label: 'About Me', position: 'left'},
                 {to: '/resume', label: 'Resume', position: 'left'},
                 {to: '/projects', label: 'Projects', position: 'left'},
-                ...(hasBooks ? [{to: '/books', label: 'Bookshelf', position: 'left' as const}] : []),
+                {to: '/books', label: 'Bookshelf', position: 'left'},
                 {
                     label: 'Runs',
                     position: 'left', // or 'right'
