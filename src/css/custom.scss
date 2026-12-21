@@ -82,3 +82,28 @@ nav.navbar--fixed-top.navbar--dark {
     text-decoration-thickness: 3px;
   }
 }
+
+/*
+ * The navbar is dark, which makes Infima render link text white, but dropdown menus keep a light
+ * background. Give dropdown items dark text so hover and active states stay readable.
+ */
+.navbar--dark .dropdown__menu {
+  .dropdown__link,
+  .dropdown__link:hover,
+  .dropdown__link--active,
+  .dropdown__link--active:hover {
+    color: var(--ifm-color-emphasis-900);
+  }
+
+  .dropdown__link:hover {
+    background-color: var(--ifm-color-emphasis-200);
+    color: var(--ifm-color-primary-darkest);
+  }
+
+  .dropdown__link--active,
+  .dropdown__link--active:hover {
+    background-color: var(--ifm-color-emphasis-200);
+    color: var(--ifm-color-primary-darkest);
+    font-weight: var(--ifm-font-weight-semibold);
+  }
+}
