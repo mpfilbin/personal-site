@@ -1,1 +1,157 @@
-[]
+[
+  {
+    "title": "Fundamentals of Software Architecture",
+    "author": "Mark Richards & Neal Ford",
+    "status": "read",
+    "categories": [
+      "Architecture"
+    ],
+    "isbn": "9781492043454"
+  },
+  {
+    "title": "Software Architecture: The Hard Parts",
+    "author": "Neal Ford, Mark Richards, Pramod Sadalage & Zhamak Dehghani",
+    "status": "reading",
+    "categories": [
+      "Architecture"
+    ],
+    "isbn": "9781492086895"
+  },
+  {
+    "title": "Clean Architecture",
+    "author": "Robert C. Martin",
+    "status": "read",
+    "categories": [
+      "Architecture",
+      "Craftsmanship"
+    ],
+    "isbn": "9780134494166"
+  },
+  {
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "status": "read",
+    "categories": [
+      "Craftsmanship"
+    ],
+    "isbn": "9780132350884"
+  },
+  {
+    "title": "Clean Agile",
+    "author": "Robert C. Martin",
+    "status": "read",
+    "categories": [
+      "Agile",
+      "Craftsmanship"
+    ],
+    "isbn": "9780135781869"
+  },
+  {
+    "title": "The Clean Coder",
+    "author": "Robert C. Martin",
+    "status": "read",
+    "categories": [
+      "Craftsmanship"
+    ],
+    "isbn": "9780137081073"
+  },
+  {
+    "title": "We, Programmers",
+    "author": "Robert C. Martin",
+    "status": "read",
+    "categories": [
+      "Craftsmanship",
+      "History of computing"
+    ]
+  },
+  {
+    "title": "Design Patterns",
+    "author": "Erich Gamma, Richard Helm, Ralph Johnson & John Vlissides",
+    "status": "read",
+    "categories": [
+      "Design patterns"
+    ],
+    "isbn": "9780201633610"
+  },
+  {
+    "title": "Code Complete",
+    "author": "Steve McConnell",
+    "status": "read",
+    "categories": [
+      "Craftsmanship"
+    ],
+    "isbn": "9780735619678"
+  },
+  {
+    "title": "Planning Extreme Programming",
+    "author": "Kent Beck & Martin Fowler",
+    "status": "read",
+    "categories": [
+      "Agile"
+    ],
+    "isbn": "9780201710915"
+  },
+  {
+    "title": "Extreme Programming Explained",
+    "author": "Kent Beck",
+    "status": "read",
+    "categories": [
+      "Agile"
+    ],
+    "isbn": "9780321278654"
+  },
+  {
+    "title": "Domain-Driven Design",
+    "author": "Eric Evans",
+    "status": "read",
+    "categories": [
+      "Architecture"
+    ],
+    "isbn": "9780321125217"
+  },
+  {
+    "title": "Refactoring (1st & 2nd editions)",
+    "author": "Martin Fowler",
+    "status": "read",
+    "categories": [
+      "Craftsmanship"
+    ],
+    "isbn": "9780134757599"
+  },
+  {
+    "title": "Patterns of Enterprise Application Architecture",
+    "author": "Martin Fowler",
+    "status": "read",
+    "categories": [
+      "Architecture",
+      "Design patterns"
+    ],
+    "isbn": "9780321127426"
+  },
+  {
+    "title": "Composing Software",
+    "author": "Eric Elliott",
+    "status": "read",
+    "categories": [
+      "Functional programming"
+    ]
+  },
+  {
+    "title": "Design Patterns in Ruby",
+    "author": "Russ Olsen",
+    "status": "read",
+    "categories": [
+      "Design patterns"
+    ],
+    "isbn": "9780321490452"
+  },
+  {
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt & David Thomas",
+    "status": "read",
+    "categories": [
+      "Craftsmanship"
+    ],
+    "isbn": "9780135957059"
+  }
+]

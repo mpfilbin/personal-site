@@ -41,7 +41,7 @@ export default function Books(): ReactNode {
                 ) : (
                     <>
                         <p className={styles.lead}>
-                            What I'm reading, what I've finished and what's next, with a line on each.
+                            What I'm reading, what I've finished and what's next.
                         </p>
                         <form className={styles.filters} role="search" aria-label="Filter books" onSubmit={e => e.preventDefault()}>
                             <label>
