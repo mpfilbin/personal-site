@@ -40,7 +40,7 @@ export default function Home(): ReactNode {
 
   return (
     <Layout
-      title={`${name} – ${label}`}
+      title={`${label}, software architecture & security`}
       description={`${name} is a ${label} building scalable SaaS platforms, with a focus on architecture, security and engineering quality.`}>
       <header className={styles.hero}>
         <div className="container">
