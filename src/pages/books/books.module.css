@@ -1,0 +1,11 @@
+.lead { font-size: 1.1rem; max-width: 46rem; }
+.filters { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.5rem 0 .5rem; }
+.filters label { display: flex; flex-direction: column; gap: .25rem; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--ifm-color-emphasis-700); }
+.filters input, .filters select {
+  font: inherit; font-size: 1rem; text-transform: none; letter-spacing: 0; color: var(--ifm-font-color-base);
+  padding: .45rem .6rem; border: 1px solid var(--ifm-color-emphasis-400); border-radius: var(--ifm-global-radius);
+  background: var(--ifm-background-color); min-width: 11rem;
+}
+.count { color: var(--ifm-color-emphasis-700); margin: .5rem 0 1rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(22rem, 1fr)); gap: 1.25rem; }
+@media (max-width: 600px) { .filters label, .filters input, .filters select { width: 100%; } .grid { grid-template-columns: minmax(0, 1fr); } }

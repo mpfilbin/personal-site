@@ -1,0 +1,34 @@
+# Adding books
+
+Edit `books.json` — a list of objects. Fields:
+
+| field        | required | notes |
+|--------------|----------|-------|
+| `title`      | yes      | |
+| `author`     | yes      | |
+| `status`     | yes      | `"reading"`, `"read"` or `"want-to-read"` |
+| `categories` | no       | list of tags, e.g. `["History of computing", "Architecture"]`; they become filters |
+| `rating`     | no       | 0–5, halves allowed; shown for books you've read |
+| `note`       | no       | your one-line take |
+| `url`        | no       | link to the book on a bookstore, or to a review |
+| `isbn`       | no       | ISBN-10/13 without dashes; used to fetch the cover |
+| `finished`   | no       | `"2025-11"`; sorts the read list newest first |
+
+Example:
+
+```json
+{
+  "title": "Example Book",
+  "author": "A. Author",
+  "status": "read",
+  "categories": ["History of computing"],
+  "rating": 4.5,
+  "note": "One line on why it's worth reading.",
+  "url": "https://example.com/book",
+  "isbn": "9780000000000",
+  "finished": "2025-11"
+}
+```
+
+Then run `npm run books:covers` to download covers for any new ISBNs into `static/img/books/`.
+While the list is empty, the page is hidden from the navbar and the sitemap, and marked `noindex`.

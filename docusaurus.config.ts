@@ -1,6 +1,10 @@
 import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
+import books from './src/data/books.json';
+
+// The bookshelf stays out of the navbar and sitemap until there are books on it.
+const hasBooks = books.length > 0;
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
@@ -93,7 +97,7 @@ const config: Config = {
                     changefreq: null,
                     priority: null,
                     // Empty placeholder sections that would only dilute the site in search results.
-                    ignorePatterns: ['/blog/**', '/docs/**'],
+                    ignorePatterns: ['/blog/**', '/docs/**', ...(hasBooks ? [] : ['/books/**'])],
                 },
                 blog: {
                     showReadingTime: true,
@@ -135,6 +139,7 @@ const config: Config = {
                 {to: '/about', label: 'About Me', position: 'left'},
                 {to: '/resume', label: 'Resume', position: 'left'},
                 {to: '/projects', label: 'Projects', position: 'left'},
+                ...(hasBooks ? [{to: '/books', label: 'Bookshelf', position: 'left' as const}] : []),
                 {
                     label: 'Runs',
                     position: 'left', // or 'right'
