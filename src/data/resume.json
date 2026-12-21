@@ -1,0 +1,249 @@
+{
+  "$schema": "https://storage16f278.blob.core.windows.net/resume/resume-schema.json",
+  "basics": {
+    "summary": "Software Professional with extensive experience in software development, architecture, security, and quality engineering. Skilled in leading technical initiatives, promoting engineering excellence, and building scalable SaaS solutions. Deep expertise in TypeScript, JavaScript, Node.js, and cloud technologies.",
+    "location": {
+      "countryCode": "US",
+      "region": "Colorado",
+      "city": "Arvada"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "url": "https://www.linkedin.com/in/michael-filbin"
+      }
+    ],
+    "image": "/img/resume-photo.png",
+    "email": "mike@filb.in",
+    "label": "Principal Software Engineer",
+    "name": "Michael Filbin",
+    "url": "https://mike.filb.in"
+  },
+  "work": [
+    {
+      "location": "Boulder, CO",
+      "position": "Principal Software Development Engineer",
+      "summary": "Leading principal-level engineering work on the Workday Everywhere platform, focusing on architecture, security, quality engineering, and AI integration while mentoring teams and driving technical excellence.",
+      "startDate": "2018-10",
+      "highlights": [
+        "Championed security initiatives for the Workday Everywhere organization, helping teams understand company-wide security efforts, extracting team-specific requirements, and identifying work necessary to satisfy those requirements",
+        "Architected extensible, centralized data layer that abstracts multiple data sources behind ad-hoc, queryable APIs, enabling flexible data combinations for emerging use cases while handling cross-cutting concerns like rate limiting, authentication, and logging—replacing the previous approach of hand-crafting expensive, complex query integrations",
+        "Designed, developed, and implemented a process for making, communicating, and recording architecture decisions within Workday Everywhere",
+        "Optimized Peakon Employee Voice for Teams to mitigate rate limiting for  by implementing comprehensive instrumentation, simplifying the architecture, and removing performance bottlenecks",
+        "Identified and prioritized key technical and architectural initiatives to provide strategic technical leadership"
+      ],
+      "name": "Workday",
+      "url": "https://workday.com"
+    },
+    {
+      "location": "Arvada, Colorado",
+      "position": "Consultant",
+      "summary": "Operated a sole proprietorship consulting agency that performed contract product development.",
+      "startDate": "2015-09",
+      "highlights": [
+        "Designed and implemented build automation and backend services for medical Spanish certification system."
+      ],
+      "name": "Filbin Consulting LLC",
+      "url": "https://mike.filb.in"
+    },
+    {
+      "location": "Denver, Colorado",
+      "position": "Principal Software Engineer",
+      "summary": "Continued development and enhancement of the CA Agile Central SaaS platform following CA's acquisition of Rally Software.",
+      "startDate": "2015-08",
+      "url": "https://broadcom.com",
+      "name": "CA Technologies (Broadcom Acquisition)",
+      "highlights": [
+        "Maintained and enhanced the CA Agile Central product with new functionality",
+        "Developed ancillary developer tooling to support software delivery teams",
+        "Mentored and coached junior engineers, improving team performance and technical capabilities",
+        "Created thoughtful technical documentation to effectively convey architectural intent"
+      ]
+    },
+    {
+      "location": "Denver, Colorado",
+      "position": "Senior Software Engineer",
+      "endDate": "2015-08",
+      "startDate": "2015-05",
+      "summary": "Contributed to Rally's Agile lifecycle management platform during the transition period leading to CA Technologies acquisition.",
+      "name": "Rally Software Development Corp (CA Acquisition)",
+      "url": "https://valueops.broadcom.com/products/rally"
+    },
+    {
+      "location": "Broomfield, Colorado",
+      "position": "Consultant & Automation Engineer",
+      "endDate": "2015-05",
+      "startDate": "2015-01",
+      "summary": "Delivered consulting services focused on automation engineering, source code management, and continuous delivery implementations.",
+      "url": "https://aspenware.com/",
+      "name": "Aspenware Internet Solutions",
+      "highlights": [
+        "Evaluated source code management models and implemented automated deployment workflows for TransFirst",
+        "Provided documented automated release processes and paths to continual delivery models",
+        "Provided technical advice on source code management, integration, unit testing, and deployment for SnowSports",
+        "Audited user registration portal for accessibility requirements",
+        "Implemented changes to improve user experience and achieve compliance requirements"
+      ]
+    },
+    {
+      "location": "Denver, Colorado",
+      "position": "Developer & DevOps Engineer",
+      "endDate": "2015-01",
+      "startDate": "2013-09",
+      "summary": "Developed enterprise solutions combining custom application development with DevOps practices, including ERP implementations and integration projects.",
+      "url": "https://aspenware.com/",
+      "name": "Aspenware Internet Solutions",
+      "highlights": [
+        "Implemented enterprise resource management tool using Odoo for Caption Colorado",
+        "Integrated data across multiple databases and applications over enterprise service bus",
+        "Developed forward-chaining rules engine to recommend captioner-event pairings",
+        "Implemented custom content management and customer relationship management solution for Mountain Travel Symposium"
+      ]
+    },
+    {
+      "location": "Denver, Colorado",
+      "position": "Lead Developer",
+      "endDate": "2013-09",
+      "startDate": "2012-01",
+      "summary": "Led development team building modern web applications with Node.js, managed infrastructure automation, and delivered custom CMS and CRM solutions for diverse clients.",
+      "url": "https://aspenware.com/",
+      "name": "Aspenware Internet Solutions",
+      "highlights": [
+        "Led team of three developers and a designer for Hosting customer portal application",
+        "Created flexible, modular application with separate build and deployment pipelines",
+        "Developed Node.js services layer, synchronization daemon, and rich client-side application for Local Gravity",
+        "Configured web services and UI servers with Puppet manifests for ease of provisioning",
+        "Designed custom content management and customer relationship management solution for Mountain Travel Symposium",
+        "Worked on Pearson/eCollege learning management system using Dojo",
+        "Implemented dynamic menuing system with drag-and-drop editing",
+        "Wrote REST web services on Node.js with Elastic Search backed query, authentication, and bookmarking services"
+      ]
+    },
+    {
+      "location": "Broomfield, Colorado",
+      "position": "Software Engineer",
+      "endDate": "2014-06",
+      "startDate": "2012-11",
+      "summary": "Modernized build processes and front-end architecture, transitioning from monolithic to modular UI design patterns.",
+      "name": "Gogy Inc",
+      "highlights": [
+        "Created automated build and deployment pipeline using Jenkins and Capistrano",
+        "Re-wrote user interface moving from jQuery-driven to modular and reusable architecture"
+      ]
+    },
+    {
+      "location": "Santa Fe, New Mexico",
+      "position": "Web Developer",
+      "endDate": "2011-04",
+      "startDate": "2011-02",
+      "summary": "Designed and developed a custom gallery website to showcase installation art for exhibition purposes.",
+      "name": "Leah Stravinsky",
+      "highlights": [
+        "Produced gallery-style website for installation art exhibition"
+      ]
+    },
+    {
+      "location": "Denver, Colorado",
+      "position": "Certified Hazardous Materials Managers",
+      "endDate": "2010-09",
+      "startDate": "2010-07",
+      "summary": "Improved deployment automation and developed integration solutions for database-driven mass communication systems.",
+      "name": "CORE TECHNOLOGIES",
+      "highlights": [
+        "Re-wrote deployment scripts for CHMM",
+        "Implemented mass-mailing solution and troubleshot 3rd party integration with Microsoft Access using ODBC"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming Languages",
+      "keywords": [
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Java",
+        "Go",
+        "Ruby",
+        "C Sharp"
+      ]
+    },
+    {
+      "name": "Software Development",
+      "keywords": [
+        "Software as a Service (SaaS)",
+        "Application Design",
+        "Application Development",
+        "Functional Programming",
+        "Object-Oriented Design",
+        "SDLC automation"
+      ]
+    },
+    {
+      "name": "Security",
+      "keywords": [
+        "Threat Modeling",
+        "Secure Software Development",
+        "Security Reviews"
+      ]
+    },
+    {
+      "name": "Testing & Quality",
+      "keywords": [
+        "Test Design",
+        "Test Automation",
+        "API Development"
+      ]
+    },
+    {
+      "name": "DevOps & Tools",
+      "keywords": [
+        "Container Virtualization (Docker)",
+        "Unix/Linux Shell Scripting",
+        "Source Control Management"
+      ]
+    },
+    {
+      "name": "Architecture & Design",
+      "keywords": [
+        "Architecture Development",
+        "Architecture Governance",
+        "Architecture Management",
+        "Architecture Principles",
+        "Algorithmic Thinking",
+        "Distributed Systems",
+        "Microservices"
+      ]
+    }
+  ],
+  "memberships": [
+    {
+      "organization": "Institute for Electrical and Electronics Engineers (IEEE)",
+      "affiliationType": "Member",
+      "startDate": "2020-11-06",
+      "url": "https://www.ieee.org"
+    },
+    {
+      "organization": "Association for Computing Machinery (ACM)",
+      "affiliationType": "Professional Member",
+      "startDate": "2025-11",
+      "url": "https://www.acm.org"
+    },
+    {
+      "organization": "Free Software Foundation",
+      "affiliationType": "Associate Member",
+      "startDate": "2012-01",
+      "url": "https://fsf.org"
+    }
+  ],
+  "education": [
+    {
+      "area": "Biology",
+      "url": "https://ucdenver.edu",
+      "endDate": "2008-07",
+      "startDate": "2003-08",
+      "institution": "University of Colorado",
+      "studyType": "Bachelor of Science"
+    }
+  ]
+}
