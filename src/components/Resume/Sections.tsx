@@ -12,8 +12,11 @@ export interface SectionProps {
 
 const defaultData = resumeData as ResumeData;
 
+/** DOM id of a section heading, shared with the section navigation. */
+export const sectionId = (title: string) => `resume-${title.toLowerCase().replace(/\W+/g, '-')}`;
+
 function Section({title, children}: {title: string; children: React.ReactNode}) {
-    const id = `resume-${title.toLowerCase().replace(/\W+/g, '-')}`;
+    const id = sectionId(title);
     return (
         <section className={styles.section} aria-labelledby={id}>
             <h2 id={id} className={styles.sectionTitle}>{title}</h2>
