@@ -1,14 +1,14 @@
 import React from 'react';
 import styles from './styles.module.css';
 import DownloadResumeButton from './DownloadResumeButton';
-import ResumeNav from './ResumeNav';
+import PageWithNav from '../PageNav';
 import {
     ResumeEducation, ResumeHeader, ResumeMemberships, ResumeSkills, ResumeSummary, ResumeWork,
     type SectionProps,
 } from './Sections';
 
 export {
-    DownloadResumeButton, ResumeNav, ResumeEducation, ResumeHeader, ResumeMemberships, ResumeSkills, ResumeSummary, ResumeWork,
+    DownloadResumeButton, ResumeEducation, ResumeHeader, ResumeMemberships, ResumeSkills, ResumeSummary, ResumeWork,
 };
 export type {ResumeData} from './types';
 
@@ -20,8 +20,7 @@ interface ResumeProps extends SectionProps {
 /** The whole resume. Use the individual section components to compose a custom layout. */
 export function Resume({data, showDownload = true}: ResumeProps) {
     return (
-        <div className={styles.layout}>
-            <ResumeNav data={data}/>
+        <PageWithNav ariaLabel="Resume sections">
             <article className={styles.resume}>
                 {showDownload && <DownloadResumeButton data={data}/>}
                 <ResumeHeader data={data}/>
@@ -31,7 +30,7 @@ export function Resume({data, showDownload = true}: ResumeProps) {
                 <ResumeEducation data={data}/>
                 <ResumeMemberships data={data}/>
             </article>
-        </div>
+        </PageWithNav>
     );
 }
 

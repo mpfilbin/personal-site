@@ -1,26 +1,4 @@
-/* Two columns: section navigation on the left, the resume on the right. */
-.layout {
-  display: grid; grid-template-columns: 11rem minmax(0, 52rem); gap: 2rem;
-  justify-content: center; align-items: start;
-}
 .resume { min-width: 0; }
-
-.nav {
-  position: sticky; top: calc(var(--ifm-navbar-height) + 1.5rem);
-  padding: .75rem; border-radius: var(--ifm-global-radius);
-  border: 1px solid var(--ifm-color-emphasis-300); background: var(--ifm-background-surface-color);
-}
-.navTitle { margin: 0 0 .5rem; font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--ifm-color-emphasis-700); }
-.navList { list-style: none; margin: 0; padding: 0; }
-.navLink {
-  display: block; padding: .3rem .5rem; border-left: 3px solid transparent;
-  color: var(--ifm-font-color-base); text-decoration: none;
-}
-.navLink:hover { color: var(--ifm-color-primary); text-decoration: none; background: var(--ifm-hover-overlay); }
-.navLinkActive { border-left-color: var(--ifm-color-primary); color: var(--ifm-color-primary); font-weight: 600; }
-
-/* Section headings stop below the fixed site navbar when scrolled to. */
-.sectionTitle { scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem); }
 
 .header { display: flex; gap: 1.5rem; align-items: center; margin-bottom: 1.5rem; }
 .photo { width: 8rem; height: 8rem; border-radius: 50%; object-fit: cover; flex: none; }
@@ -47,14 +25,6 @@
 
 .actions { margin-bottom: 1rem; display: flex; justify-content: flex-end; }
 .error { color: var(--ifm-color-danger); margin-left: 1rem; align-self: center; }
-
-@media (max-width: 996px) {
-  .layout { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
-  .nav { position: static; }
-  .navList { display: flex; flex-wrap: wrap; gap: .25rem; }
-  .navLink { border-left: 0; border-bottom: 3px solid transparent; }
-  .navLinkActive { border-bottom-color: var(--ifm-color-primary); }
-}
 
 @media (max-width: 600px) {
   .header { flex-direction: column; text-align: center; }
