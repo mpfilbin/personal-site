@@ -135,7 +135,8 @@
     "status": "read",
     "categories": [
       "Functional programming"
-    ]
+    ],
+    "isbn": "9781661212568"
   },
   {
     "title": "Design Patterns in Ruby",
