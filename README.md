@@ -5,7 +5,7 @@ This website is built using Docusaurus (v3) — a modern static site generator f
 ## Quickstart (for contributors)
 
 - Requirements
-  - Node: >= 20.0 (see `package.json` "engines"). Use nvm/n to manage versions if needed.
+  - Node: >= 20.0 (22 LTS used in CI) (see `package.json` "engines"). Use nvm/n to manage versions if needed.
   - A package manager: npm (recommended) or yarn. This repo works with the default npm tooling in scripts.
 
 - Install dependencies
