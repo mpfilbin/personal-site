@@ -3,21 +3,27 @@
  * and scoped locally.
  */
 
-.heroBanner {
-  padding: 4rem 0;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
-}
+.hero { padding: 4rem 0; background: var(--ifm-color-emphasis-100); }
+.heroInner { display: flex; align-items: center; justify-content: center; gap: 3rem; }
+.headshot { width: 200px; height: 200px; border-radius: 50%; object-fit: cover; flex: none; background: var(--ifm-color-emphasis-200); }
+.heroTitle { font-size: 3rem; margin: 0; }
+.heroLabel { font-size: 1.4rem; color: var(--ifm-color-primary); margin: 0 0 .75rem; }
+.tagline { font-size: 1.15rem; max-width: 34rem; color: var(--ifm-color-emphasis-800); }
+.buttons { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.5rem; }
+
+.section { padding: 3rem 0; }
+.sectionAlt { padding: 3rem 0; background: var(--ifm-color-emphasis-100); }
+.narrow { max-width: 44rem; margin: 0 auto; }
+.centered { text-align: center; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
+.grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1.5rem; margin: 1.5rem 0; }
+
+.links { display: flex; flex-wrap: wrap; gap: .5rem 2rem; list-style: none; padding: 0; margin: 0; }
 
 @media screen and (max-width: 996px) {
-  .heroBanner {
-    padding: 2rem;
-  }
-}
-
-.buttons {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  .hero { padding: 2rem 0; }
+  .heroInner { flex-direction: column; text-align: center; gap: 1.5rem; }
+  .heroTitle { font-size: 2.25rem; }
+  .buttons { justify-content: center; }
 }

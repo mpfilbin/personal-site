@@ -6,7 +6,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
     title: 'Mike Filbin',
-    tagline: '...TODO: Come up with a tagline...',
+    tagline: 'Building scalable SaaS platforms with a focus on architecture, security, and engineering quality.',
     favicon: 'img/favicon.ico',
     plugins: [
         'docusaurus-plugin-sass'
