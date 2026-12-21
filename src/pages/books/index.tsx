@@ -8,24 +8,34 @@ import styles from './books.module.css';
 const ORDER: BookStatus[] = ['reading', 'read', 'want-to-read'];
 const all = books as Book[];
 
+const authorsOf = (b: Book): string[] =>
+    b.authors ?? b.author.replace(/\s+et al\.?$/, '').split(/,\s*|\s+&\s+/).map(a => a.trim()).filter(Boolean);
+const surname = (name: string) => name.replace(/\s+(Jr|Sr)\.?$/, '').split(' ').pop() ?? name;
+
 export default function Books(): ReactNode {
     const [status, setStatus] = useState<'all' | BookStatus>('all');
     const [category, setCategory] = useState('all');
+    const [author, setAuthor] = useState('all');
     const [query, setQuery] = useState('');
 
     const categories = useMemo(
         () => Array.from(new Set(all.flatMap(b => b.categories ?? []))).sort((a, b) => a.localeCompare(b)), []);
+
+    const authors = useMemo(
+        () => Array.from(new Set(all.flatMap(authorsOf)))
+            .sort((a, b) => surname(a).localeCompare(surname(b)) || a.localeCompare(b)), []);
 
     const visible = useMemo(() => {
         const q = query.trim().toLowerCase();
         return all
             .filter(b => status === 'all' || b.status === status)
             .filter(b => category === 'all' || b.categories?.includes(category))
+            .filter(b => author === 'all' || authorsOf(b).includes(author))
             .filter(b => !q || `${b.title} ${b.author}`.toLowerCase().includes(q))
             .sort((a, b) => ORDER.indexOf(a.status) - ORDER.indexOf(b.status)
                 || (b.finished ?? '').localeCompare(a.finished ?? '')
                 || a.title.localeCompare(b.title));
-    }, [status, category, query]);
+    }, [status, category, author, query]);
 
     const empty = all.length === 0;
 
@@ -55,6 +65,15 @@ export default function Books(): ReactNode {
                                     {ORDER.map(s => <option key={s} value={s}>{STATUS_LABEL[s]}</option>)}
                                 </select>
                             </label>
+                            {authors.length > 1 && (
+                                <label>
+                                    <span>Author</span>
+                                    <select value={author} onChange={e => setAuthor(e.target.value)}>
+                                        <option value="all">All authors</option>
+                                        {authors.map(a => <option key={a} value={a}>{a}</option>)}
+                                    </select>
+                                </label>
+                            )}
                             {categories.length > 0 && (
                                 <label>
                                     <span>Category</span>

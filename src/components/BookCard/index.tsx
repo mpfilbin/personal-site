@@ -8,7 +8,10 @@ export type BookStatus = 'reading' | 'read' | 'want-to-read';
 
 export interface Book {
     title: string;
+    /** Display string, e.g. "Mark Richards & Neal Ford". */
     author: string;
+    /** Individual authors, used for the author filter. Falls back to splitting `author`. */
+    authors?: string[];
     status: BookStatus;
     categories?: string[];
     rating?: number;

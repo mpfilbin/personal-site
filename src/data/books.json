@@ -2,542 +2,792 @@
   {
     "title": "Fundamentals of Software Architecture",
     "author": "Mark Richards & Neal Ford",
+    "authors": [
+      "Mark Richards",
+      "Neal Ford"
+    ],
     "status": "read",
     "categories": [
       "Architecture"
     ],
+    "url": "https://www.amazon.com/dp/1492043451",
     "isbn": "9781492043454"
   },
   {
     "title": "Software Architecture: The Hard Parts",
     "author": "Neal Ford, Mark Richards, Pramod Sadalage & Zhamak Dehghani",
+    "authors": [
+      "Neal Ford",
+      "Mark Richards",
+      "Pramod Sadalage",
+      "Zhamak Dehghani"
+    ],
     "status": "reading",
     "categories": [
       "Architecture"
     ],
+    "url": "https://www.amazon.com/dp/1492086894",
     "isbn": "9781492086895"
   },
   {
     "title": "Clean Architecture",
     "author": "Robert C. Martin",
+    "authors": [
+      "Robert C. Martin"
+    ],
     "status": "read",
     "categories": [
       "Architecture",
       "Craftsmanship"
     ],
+    "url": "https://www.amazon.com/dp/0134494164",
     "isbn": "9780134494166"
   },
   {
     "title": "Clean Code",
     "author": "Robert C. Martin",
+    "authors": [
+      "Robert C. Martin"
+    ],
     "status": "read",
     "categories": [
       "Craftsmanship"
     ],
+    "url": "https://www.amazon.com/dp/0132350882",
     "isbn": "9780132350884"
   },
   {
     "title": "Clean Agile",
     "author": "Robert C. Martin",
+    "authors": [
+      "Robert C. Martin"
+    ],
     "status": "read",
     "categories": [
       "Agile",
       "Craftsmanship"
     ],
+    "url": "https://www.amazon.com/dp/0135781868",
     "isbn": "9780135781869"
   },
   {
     "title": "The Clean Coder",
     "author": "Robert C. Martin",
+    "authors": [
+      "Robert C. Martin"
+    ],
     "status": "read",
     "categories": [
       "Craftsmanship"
     ],
+    "url": "https://www.amazon.com/dp/0137081073",
     "isbn": "9780137081073"
   },
   {
     "title": "We, Programmers",
     "author": "Robert C. Martin",
+    "authors": [
+      "Robert C. Martin"
+    ],
     "status": "read",
     "categories": [
       "Craftsmanship",
       "History of computing"
     ],
-    "isbn": "9780135344231"
+    "url": "https://www.amazon.com/dp/0135344263",
+    "isbn": "9780135344262"
   },
   {
     "title": "Design Patterns",
     "author": "Erich Gamma, Richard Helm, Ralph Johnson & John Vlissides",
+    "authors": [
+      "Erich Gamma",
+      "Richard Helm",
+      "Ralph Johnson",
+      "John Vlissides"
+    ],
     "status": "read",
     "categories": [
       "Design patterns"
     ],
+    "url": "https://www.amazon.com/dp/0201633612",
     "isbn": "9780201633610"
   },
   {
     "title": "Code Complete",
     "author": "Steve McConnell",
+    "authors": [
+      "Steve McConnell"
+    ],
     "status": "read",
     "categories": [
       "Craftsmanship"
     ],
+    "url": "https://www.amazon.com/dp/0735619670",
     "isbn": "9780735619678"
   },
   {
     "title": "Planning Extreme Programming",
     "author": "Kent Beck & Martin Fowler",
+    "authors": [
+      "Kent Beck",
+      "Martin Fowler"
+    ],
     "status": "read",
     "categories": [
       "Agile"
     ],
+    "url": "https://www.amazon.com/dp/0201710919",
     "isbn": "9780201710915"
   },
   {
     "title": "Extreme Programming Explained",
     "author": "Kent Beck",
+    "authors": [
+      "Kent Beck"
+    ],
     "status": "read",
     "categories": [
       "Agile"
     ],
+    "url": "https://www.amazon.com/dp/0321278658",
     "isbn": "9780321278654"
   },
   {
     "title": "Domain-Driven Design",
     "author": "Eric Evans",
+    "authors": [
+      "Eric Evans"
+    ],
     "status": "read",
     "categories": [
       "Architecture"
     ],
+    "url": "https://www.amazon.com/dp/0321125215",
     "isbn": "9780321125217"
   },
   {
     "title": "Refactoring (1st & 2nd editions)",
     "author": "Martin Fowler",
+    "authors": [
+      "Martin Fowler"
+    ],
     "status": "read",
     "categories": [
       "Craftsmanship"
     ],
+    "url": "https://www.amazon.com/dp/0134757599",
     "isbn": "9780134757599"
   },
   {
     "title": "Patterns of Enterprise Application Architecture",
     "author": "Martin Fowler",
+    "authors": [
+      "Martin Fowler"
+    ],
     "status": "read",
     "categories": [
       "Architecture",
       "Design patterns"
     ],
+    "url": "https://www.amazon.com/dp/0321127420",
     "isbn": "9780321127426"
   },
   {
     "title": "Composing Software",
     "author": "Eric Elliott",
+    "authors": [
+      "Eric Elliott"
+    ],
     "status": "read",
     "categories": [
       "Functional programming"
     ],
+    "url": "https://www.amazon.com/dp/1661212565",
     "isbn": "9781661212568"
   },
   {
     "title": "Design Patterns in Ruby",
     "author": "Russ Olsen",
+    "authors": [
+      "Russ Olsen"
+    ],
     "status": "read",
     "categories": [
       "Design patterns"
     ],
+    "url": "https://www.amazon.com/dp/0321490452",
     "isbn": "9780321490452"
   },
   {
     "title": "The Pragmatic Programmer",
     "author": "Andrew Hunt & David Thomas",
+    "authors": [
+      "Andrew Hunt",
+      "David Thomas"
+    ],
     "status": "read",
     "categories": [
       "Craftsmanship"
     ],
+    "url": "https://www.amazon.com/dp/0135957052",
     "isbn": "9780135957059"
   },
   {
     "title": "Test-Driven Development: By Example",
     "author": "Kent Beck",
+    "authors": [
+      "Kent Beck"
+    ],
     "status": "want-to-read",
     "categories": [
       "Testing",
       "Agile",
       "Craftsmanship"
     ],
+    "url": "https://www.amazon.com/dp/0321146530",
     "isbn": "9780321146533"
   },
   {
     "title": "Slack",
     "author": "Tom DeMarco",
+    "authors": [
+      "Tom DeMarco"
+    ],
     "status": "want-to-read",
     "categories": [
       "Project management"
     ],
+    "url": "https://www.amazon.com/dp/0767907698",
     "isbn": "9780767907699"
   },
   {
     "title": "The Deadline",
     "author": "Tom DeMarco",
+    "authors": [
+      "Tom DeMarco"
+    ],
     "status": "want-to-read",
     "categories": [
       "Project management"
     ],
+    "url": "https://www.amazon.com/dp/0932633390",
     "isbn": "9780932633392"
   },
   {
     "title": "Controlling Software Projects",
     "author": "Tom DeMarco",
+    "authors": [
+      "Tom DeMarco"
+    ],
     "status": "want-to-read",
     "categories": [
       "Project management"
     ],
+    "url": "https://www.amazon.com/dp/0131717111",
     "isbn": "9780131717114"
   },
   {
     "title": "Structured Analysis and System Specification",
     "author": "Tom DeMarco",
+    "authors": [
+      "Tom DeMarco"
+    ],
     "status": "want-to-read",
     "categories": [
       "Requirements & analysis",
       "Software engineering"
     ],
+    "url": "https://www.amazon.com/dp/0138543801",
     "isbn": "9780138543808"
   },
   {
     "title": "User Stories Applied",
     "author": "Mike Cohn",
+    "authors": [
+      "Mike Cohn"
+    ],
     "status": "want-to-read",
     "categories": [
       "Agile",
       "Requirements & analysis"
     ],
+    "url": "https://www.amazon.com/dp/0321205685",
     "isbn": "9780321205681"
   },
   {
     "title": "Continuous Delivery",
     "author": "Jez Humble & David Farley",
+    "authors": [
+      "Jez Humble",
+      "David Farley"
+    ],
     "status": "want-to-read",
     "categories": [
       "Delivery"
     ],
+    "url": "https://www.amazon.com/dp/0321601912",
     "isbn": "9780321601919"
   },
   {
     "title": "Object-Oriented Software Construction",
     "author": "Bertrand Meyer",
+    "authors": [
+      "Bertrand Meyer"
+    ],
     "status": "want-to-read",
     "categories": [
       "Object-oriented design"
     ],
+    "url": "https://www.amazon.com/dp/0136291554",
     "isbn": "9780136291558"
   },
   {
     "title": "Growing Object-Oriented Software, Guided by Tests",
     "author": "Steve Freeman & Nat Pryce",
+    "authors": [
+      "Steve Freeman",
+      "Nat Pryce"
+    ],
     "status": "want-to-read",
     "categories": [
       "Testing",
       "Object-oriented design"
     ],
+    "url": "https://www.amazon.com/dp/0321503627",
     "isbn": "9780321503626"
   },
   {
     "title": "Object-Oriented Analysis and Design with Applications",
     "author": "Grady Booch et al.",
+    "authors": [
+      "Grady Booch"
+    ],
     "status": "want-to-read",
     "categories": [
       "Object-oriented design"
     ],
+    "url": "https://www.amazon.com/dp/0805353402",
     "isbn": "9780805353402"
   },
   {
     "title": "Building Microservices",
     "author": "Sam Newman",
+    "authors": [
+      "Sam Newman"
+    ],
     "status": "want-to-read",
     "categories": [
       "Microservices",
       "Architecture"
     ],
+    "url": "https://www.amazon.com/dp/1491950358",
     "isbn": "9781491950357"
   },
   {
     "title": "Object-Oriented Software Engineering: A Use Case Driven Approach",
     "author": "Ivar Jacobson et al.",
+    "authors": [
+      "Ivar Jacobson"
+    ],
     "status": "want-to-read",
     "categories": [
       "Object-oriented design",
       "Software engineering"
     ],
+    "url": "https://www.amazon.com/dp/0201544350",
     "isbn": "9780201544350"
   },
   {
     "title": "What Every Programmer Should Know About Object-Oriented Design",
     "author": "Meilir Page-Jones",
+    "authors": [
+      "Meilir Page-Jones"
+    ],
     "status": "want-to-read",
     "categories": [
       "Object-oriented design"
     ],
+    "url": "https://www.amazon.com/dp/0932633315",
     "isbn": "9780932633316"
   },
   {
     "title": "Agile Principles, Patterns, and Practices in C#",
     "author": "Robert C. Martin & Micah Martin",
+    "authors": [
+      "Robert C. Martin",
+      "Micah Martin"
+    ],
     "status": "want-to-read",
     "categories": [
       "Agile",
       "Object-oriented design"
     ],
+    "url": "https://www.amazon.com/dp/0131857258",
     "isbn": "9780132055109"
   },
   {
     "title": "Functional Design: Principles, Patterns, and Practices",
     "author": "Robert C. Martin",
+    "authors": [
+      "Robert C. Martin"
+    ],
     "status": "want-to-read",
     "categories": [
       "Functional programming",
       "Craftsmanship"
-    ]
+    ],
+    "url": "https://www.amazon.com/dp/B0DFMSV79P"
   },
   {
     "title": "FIT for Developing Software",
     "author": "Rick Mugridge & Ward Cunningham",
+    "authors": [
+      "Rick Mugridge",
+      "Ward Cunningham"
+    ],
     "status": "want-to-read",
     "categories": [
       "Testing",
       "Agile"
     ],
+    "url": "https://www.amazon.com/dp/0321269349",
     "isbn": "9780321269348"
   },
   {
     "title": "Structured Design",
     "author": "Edward Yourdon & Larry L. Constantine",
+    "authors": [
+      "Edward Yourdon",
+      "Larry L. Constantine"
+    ],
     "status": "want-to-read",
     "categories": [
       "Software engineering"
     ],
+    "url": "https://www.amazon.com/dp/0917072111",
     "isbn": "9780917072116"
   },
   {
     "title": "Designing Object-Oriented C++ Applications Using the Booch Method",
     "author": "Robert C. Martin",
+    "authors": [
+      "Robert C. Martin"
+    ],
     "status": "want-to-read",
     "categories": [
       "Object-oriented design"
     ],
+    "url": "https://www.amazon.com/dp/0132038374",
     "isbn": "9780132038379"
   },
   {
     "title": "Software Architecture in Practice",
     "author": "Len Bass, Paul Clements & Rick Kazman",
+    "authors": [
+      "Len Bass",
+      "Paul Clements",
+      "Rick Kazman"
+    ],
     "status": "want-to-read",
     "categories": [
       "Architecture"
     ],
+    "url": "https://www.amazon.com/dp/0321154959",
     "isbn": "9780321154958"
   },
   {
     "title": "Analysis Patterns: Reusable Object Models",
     "author": "Martin Fowler",
+    "authors": [
+      "Martin Fowler"
+    ],
     "status": "want-to-read",
     "categories": [
       "Design patterns",
       "Requirements & analysis"
     ],
+    "url": "https://www.amazon.com/dp/0201895420",
     "isbn": "9780201895421"
   },
   {
     "title": "Software Estimation: Demystifying the Black Art",
     "author": "Steve McConnell",
+    "authors": [
+      "Steve McConnell"
+    ],
     "status": "want-to-read",
     "categories": [
       "Project management"
     ],
+    "url": "https://www.amazon.com/dp/0735605351",
     "isbn": "9780735605350"
   },
   {
     "title": "Metaprogramming Ruby",
     "author": "Paolo Perrotta",
+    "authors": [
+      "Paolo Perrotta"
+    ],
     "status": "read",
     "categories": [
       "Ruby"
     ],
+    "url": "https://www.amazon.com/dp/1934356476",
     "isbn": "9781934356470"
   },
   {
     "title": "The Annotated Turing",
     "author": "Charles Petzold",
+    "authors": [
+      "Charles Petzold"
+    ],
     "status": "want-to-read",
     "categories": [
       "Computer science",
       "History of computing"
     ],
+    "url": "https://www.amazon.com/dp/0470229055",
     "isbn": "9780470229057"
   },
   {
     "title": "Code: The Hidden Language of Computer Hardware and Software",
     "author": "Charles Petzold",
+    "authors": [
+      "Charles Petzold"
+    ],
     "status": "want-to-read",
     "categories": [
       "Computer science",
       "History of computing"
     ],
+    "url": "https://www.amazon.com/dp/0137909101",
     "isbn": "9780137909100"
   },
   {
     "title": "Monolith to Microservices",
     "author": "Sam Newman",
+    "authors": [
+      "Sam Newman"
+    ],
     "status": "want-to-read",
     "categories": [
       "Microservices",
       "Architecture"
     ],
+    "url": "https://www.amazon.com/dp/1492047848",
     "isbn": "9781492047841"
   },
   {
     "title": "Release It!",
     "author": "Michael T. Nygard",
+    "authors": [
+      "Michael T. Nygard"
+    ],
     "status": "want-to-read",
     "categories": [
       "Delivery",
       "Architecture"
     ],
+    "url": "https://www.amazon.com/dp/1680502395",
     "isbn": "9781680502398"
   },
   {
     "title": "Structure and Interpretation of Computer Programs",
     "author": "Harold Abelson, Gerald Jay Sussman & Julie Sussman",
+    "authors": [
+      "Harold Abelson",
+      "Gerald Jay Sussman",
+      "Julie Sussman"
+    ],
     "status": "want-to-read",
     "categories": [
       "Computer science",
       "Functional programming"
     ],
+    "url": "https://www.amazon.com/dp/0262510871",
     "isbn": "9780262510875"
   },
   {
     "title": "The Design of Design",
     "author": "Frederick P. Brooks Jr.",
+    "authors": [
+      "Frederick P. Brooks Jr."
+    ],
     "status": "want-to-read",
     "categories": [
       "Software engineering"
     ],
+    "url": "https://www.amazon.com/dp/0201362988",
     "isbn": "9780201362985"
   },
   {
     "title": "The Mythical Man-Month",
     "author": "Frederick P. Brooks Jr.",
+    "authors": [
+      "Frederick P. Brooks Jr."
+    ],
     "status": "read",
     "categories": [
       "Software engineering",
       "Project management",
       "History of computing"
     ],
+    "url": "https://www.amazon.com/dp/0201835959",
     "isbn": "9780201835953"
   },
   {
     "title": "Working Effectively with Legacy Code",
     "author": "Michael C. Feathers",
+    "authors": [
+      "Michael C. Feathers"
+    ],
     "status": "want-to-read",
     "categories": [
       "Craftsmanship",
       "Testing"
     ],
+    "url": "https://www.amazon.com/dp/0131177052",
     "isbn": "9780132931755"
   },
   {
     "title": "A Philosophy of Software Design",
     "author": "John Ousterhout",
+    "authors": [
+      "John Ousterhout"
+    ],
     "status": "want-to-read",
     "categories": [
       "Craftsmanship",
       "Architecture"
     ],
+    "url": "https://www.amazon.com/dp/1732102201",
     "isbn": "9781732102200"
   },
   {
     "title": "Structured Programming",
     "author": "Ole-Johan Dahl, Edsger W. Dijkstra & C. A. R. Hoare",
+    "authors": [
+      "Ole-Johan Dahl",
+      "Edsger W. Dijkstra",
+      "C. A. R. Hoare"
+    ],
     "status": "want-to-read",
     "categories": [
       "Computer science",
       "History of computing"
     ],
+    "url": "https://www.amazon.com/dp/0122005503",
     "isbn": "9780122005503"
   },
   {
     "title": "Modern Software Engineering",
     "author": "David Farley",
+    "authors": [
+      "David Farley"
+    ],
     "status": "want-to-read",
     "categories": [
       "Software engineering",
       "Delivery"
     ],
+    "url": "https://www.amazon.com/dp/0137314914",
     "isbn": "9780137314911"
   },
   {
     "title": "Designing Data-Intensive Applications",
     "author": "Martin Kleppmann",
+    "authors": [
+      "Martin Kleppmann"
+    ],
     "status": "want-to-read",
     "categories": [
       "Data systems",
       "Architecture"
     ],
+    "url": "https://www.amazon.com/dp/1449373321",
     "isbn": "9781449373320"
   },
   {
     "title": "Domain-Specific Languages",
     "author": "Martin Fowler & Rebecca Parsons",
+    "authors": [
+      "Martin Fowler",
+      "Rebecca Parsons"
+    ],
     "status": "want-to-read",
     "categories": [
       "Software engineering"
     ],
+    "url": "https://www.amazon.com/dp/0321712943",
     "isbn": "9780321712943"
   },
   {
     "title": "Implementing Lean Software Development",
     "author": "Mary & Tom Poppendieck",
+    "authors": [
+      "Mary Poppendieck",
+      "Tom Poppendieck"
+    ],
     "status": "want-to-read",
     "categories": [
       "Agile"
     ],
+    "url": "https://www.amazon.com/dp/0321437381",
     "isbn": "9780321437389"
   },
   {
     "title": "Agile Software Development, Principles, Patterns, and Practices",
     "author": "Robert C. Martin",
+    "authors": [
+      "Robert C. Martin"
+    ],
     "status": "want-to-read",
     "categories": [
       "Agile",
       "Object-oriented design",
       "Craftsmanship"
     ],
+    "url": "https://www.amazon.com/dp/0135974445",
     "isbn": "9780135974445"
   },
   {
     "title": "Tidy First?",
     "author": "Kent Beck",
+    "authors": [
+      "Kent Beck"
+    ],
     "status": "read",
     "categories": [
       "Craftsmanship"
     ],
+    "url": "https://www.amazon.com/dp/1098151240",
     "isbn": "9781098151249"
   },
   {
     "title": "Database Internals",
     "author": "Alex Petrov",
+    "authors": [
+      "Alex Petrov"
+    ],
     "status": "want-to-read",
     "categories": [
       "Data systems"
     ],
+    "url": "https://www.amazon.com/dp/1492040347",
     "isbn": "9781492040347"
   },
   {
     "title": "Grokking Algorithms",
     "author": "Aditya Y. Bhargava",
+    "authors": [
+      "Aditya Y. Bhargava"
+    ],
     "status": "want-to-read",
     "categories": [
       "Computer science"
     ],
+    "url": "https://www.amazon.com/dp/1617292230",
     "isbn": "9781617292231"
   }
 ]

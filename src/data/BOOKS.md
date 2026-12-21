@@ -6,6 +6,7 @@ Edit `books.json` — a list of objects. Fields:
 |--------------|----------|-------|
 | `title`      | yes      | |
 | `author`     | yes      | |
+| `authors`    | no       | list of individual authors (`["Mark Richards", "Neal Ford"]`) for the author filter; if omitted, `author` is split on commas and `&` |
 | `status`     | yes      | `"reading"`, `"read"` or `"want-to-read"` |
 | `categories` | no       | list of tags, e.g. `["History of computing", "Architecture"]`; they become filters |
 | `rating`     | no       | 0–5, halves allowed; shown for books you've read |
@@ -20,6 +21,7 @@ Example:
 {
   "title": "Example Book",
   "author": "A. Author",
+  "authors": ["A. Author"],
   "status": "read",
   "categories": ["History of computing"],
   "rating": 4.5,
