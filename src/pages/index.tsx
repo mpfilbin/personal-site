@@ -31,7 +31,7 @@ const FEATURED_PROJECTS = ['git-mcp', 'Obsidian Vault Manager', 'json-resume-edi
 
 export default function Home(): ReactNode {
   const {siteConfig} = useDocusaurusContext();
-  const headshot = useBaseUrl('/img/headshots/headshot_transparent.png');
+  const headshot = useBaseUrl('/img/headshots/headshot_400.webp');
   const {name, label, email, profiles} = resume.basics;
   const linkedIn = profiles?.find(p => p.network === 'LinkedIn')?.url;
   const featured = FEATURED_PROJECTS
@@ -45,7 +45,7 @@ export default function Home(): ReactNode {
       <header className={styles.hero}>
         <div className="container">
           <div className={styles.heroInner}>
-            <img className={styles.headshot} src={headshot} alt={`Headshot of ${name}`} width={200} height={200}/>
+            <img className={styles.headshot} src={headshot} alt={`Headshot of ${name}`} width={200} height={200} fetchPriority="high"/>
             <div>
               <h1 className={styles.heroTitle}>{name}</h1>
               <p className={styles.heroLabel}>{label}</p>

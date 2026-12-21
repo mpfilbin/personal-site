@@ -5,11 +5,53 @@ import type * as Preset from '@docusaurus/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-    title: 'Mike Filbin',
+    title: 'Michael Filbin',
     tagline: 'Building scalable SaaS platforms with a focus on architecture, security, and engineering quality.',
     favicon: 'img/favicon.ico',
     plugins: [
         'docusaurus-plugin-sass'
+    ],
+
+    headTags: [
+        // The preview deployment must never compete with the production site in search results.
+        ...(process.env.DEPLOY_ENV === 'preview'
+            ? [{tagName: 'meta' as const, attributes: {name: 'robots', content: 'noindex, nofollow'}}]
+            : []),
+        // Structured data that helps search engines connect the site to a person.
+        {
+            tagName: 'script',
+            attributes: {type: 'application/ld+json'},
+            innerHTML: JSON.stringify({
+                '@context': 'https://schema.org',
+                '@graph': [
+                    {
+                        '@type': 'WebSite',
+                        '@id': 'https://mike.filb.in/#website',
+                        url: 'https://mike.filb.in/',
+                        name: 'Michael Filbin',
+                        inLanguage: 'en',
+                        publisher: {'@id': 'https://mike.filb.in/#person'},
+                    },
+                    {
+                        '@type': 'Person',
+                        '@id': 'https://mike.filb.in/#person',
+                        name: 'Michael Filbin',
+                        alternateName: 'Mike Filbin',
+                        url: 'https://mike.filb.in/',
+                        image: 'https://mike.filb.in/img/headshots/headshot_400.webp',
+                        jobTitle: 'Principal Software Engineer',
+                        worksFor: {'@type': 'Organization', name: 'Workday', url: 'https://workday.com'},
+                        alumniOf: {'@type': 'CollegeOrUniversity', name: 'University of Colorado', url: 'https://ucdenver.edu'},
+                        address: {'@type': 'PostalAddress', addressRegion: 'CO', addressCountry: 'US'},
+                        knowsAbout: ['Software architecture', 'Application security', 'Quality engineering', 'TypeScript', 'Node.js', 'Cloud computing', 'SaaS'],
+                        sameAs: [
+                            'https://www.linkedin.com/in/michael-filbin',
+                            'https://github.com/mpfilbin',
+                        ],
+                    },
+                ],
+            }),
+        },
     ],
     // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
     future: {
@@ -21,6 +63,8 @@ const config: Config = {
     // Set the /<baseUrl>/ pathname under which your site is served
     // For GitHub pages deployment, it is often '/<projectName>/'
     baseUrl: '/',
+    // One canonical URL form (/about/) for every page, matching canonical links and the sitemap.
+    trailingSlash: true,
 
     // GitHub pages deployment config.
     // If you aren't using GitHub pages, you don't need these.
@@ -44,6 +88,13 @@ const config: Config = {
                 docs: {
                     sidebarPath: './sidebars.ts',
                 },
+                sitemap: {
+                    // Google ignores these hints.
+                    changefreq: null,
+                    priority: null,
+                    // Empty placeholder sections that would only dilute the site in search results.
+                    ignorePatterns: ['/blog/**', '/docs/**'],
+                },
                 blog: {
                     showReadingTime: true,
                     feedOptions: {
@@ -62,8 +113,11 @@ const config: Config = {
     ],
 
     themeConfig: {
-        // Replace with your project's social card
-        image: 'img/docusaurus-social-card.jpg',
+        // Default social sharing image (1200x630)
+        image: 'img/social-card.jpg',
+        metadata: [
+            {name: 'author', content: 'Michael Filbin'},
+        ],
         colorMode: {
             defaultMode: 'light',
             disableSwitch: true,
@@ -74,7 +128,7 @@ const config: Config = {
             style: 'dark',
             logo: {
                 alt: 'Mike Filbin Headshot',
-                src: 'img/headshots/headshot_transparent.png',
+                src: 'img/headshots/headshot_96.webp',
             },
             items: [
 
@@ -149,10 +203,6 @@ const config: Config = {
         footer: {
             style: 'dark',
             links: [
-                {
-                    title: 'Docs',
-                    items: [],
-                },
                 {
                     title: 'Social',
                     items: [
