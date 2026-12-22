@@ -12,6 +12,8 @@ export interface Book {
     author: string;
     /** Individual authors, used for the author filter. Falls back to splitting `author`. */
     authors?: string[];
+    /** Year of the edition you link to, or a short string like "1999 / 2018". */
+    year?: string | number;
     status: BookStatus;
     categories?: string[];
     rating?: number;
@@ -48,6 +50,12 @@ export default function BookCard({book}: {book: Book}) {
             <div className={styles.body}>
                 <h3 className={styles.title}>{title}</h3>
                 <p className={styles.author}>by {book.author}</p>
+                {(book.year || book.isbn) && (
+                    <p className={styles.details}>
+                        {book.year && <span>{book.year}</span>}
+                        {book.isbn && <span>ISBN {book.isbn}</span>}
+                    </p>
+                )}
                 <div className={styles.meta}>
                     <Pill variant={STATUS_VARIANT[book.status]}>{STATUS_LABEL[book.status]}</Pill>
                     {book.categories?.map(c => <Pill key={c} variant="neutral">{c}</Pill>)}

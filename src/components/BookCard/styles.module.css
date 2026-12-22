@@ -7,3 +7,5 @@
 .author { margin: 0; color: var(--ifm-color-emphasis-700); font-size: .9rem; }
 .meta { display: flex; flex-wrap: wrap; gap: .35rem; }
 .note { margin: .25rem 0 0; }
+
+.details { display: flex; flex-wrap: wrap; gap: 0 .75rem; margin: 0; font-size: .8rem; color: var(--ifm-color-emphasis-700); font-variant-numeric: tabular-nums; }

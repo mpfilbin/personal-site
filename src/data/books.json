@@ -6,6 +6,7 @@
       "Mark Richards",
       "Neal Ford"
     ],
+    "year": "2020",
     "status": "read",
     "categories": [
       "Architecture"
@@ -22,6 +23,7 @@
       "Pramod Sadalage",
       "Zhamak Dehghani"
     ],
+    "year": "2021",
     "status": "reading",
     "categories": [
       "Architecture"
@@ -35,6 +37,7 @@
     "authors": [
       "Robert C. Martin"
     ],
+    "year": "2017",
     "status": "read",
     "categories": [
       "Architecture",
@@ -49,6 +52,7 @@
     "authors": [
       "Robert C. Martin"
     ],
+    "year": "2008",
     "status": "read",
     "categories": [
       "Craftsmanship"
@@ -62,6 +66,7 @@
     "authors": [
       "Robert C. Martin"
     ],
+    "year": "2019",
     "status": "read",
     "categories": [
       "Agile",
@@ -76,6 +81,7 @@
     "authors": [
       "Robert C. Martin"
     ],
+    "year": "2011",
     "status": "read",
     "categories": [
       "Craftsmanship"
@@ -89,6 +95,7 @@
     "authors": [
       "Robert C. Martin"
     ],
+    "year": "2024",
     "status": "read",
     "categories": [
       "Craftsmanship",
@@ -106,6 +113,7 @@
       "Ralph Johnson",
       "John Vlissides"
     ],
+    "year": "1994",
     "status": "read",
     "categories": [
       "Design patterns"
@@ -119,6 +127,7 @@
     "authors": [
       "Steve McConnell"
     ],
+    "year": "2004",
     "status": "read",
     "categories": [
       "Craftsmanship"
@@ -133,6 +142,7 @@
       "Kent Beck",
       "Martin Fowler"
     ],
+    "year": "2000",
     "status": "read",
     "categories": [
       "Agile"
@@ -146,6 +156,7 @@
     "authors": [
       "Kent Beck"
     ],
+    "year": "2004",
     "status": "read",
     "categories": [
       "Agile"
@@ -159,6 +170,7 @@
     "authors": [
       "Eric Evans"
     ],
+    "year": "2003",
     "status": "read",
     "categories": [
       "Architecture"
@@ -172,6 +184,7 @@
     "authors": [
       "Martin Fowler"
     ],
+    "year": "1999 / 2018",
     "status": "read",
     "categories": [
       "Craftsmanship"
@@ -185,6 +198,7 @@
     "authors": [
       "Martin Fowler"
     ],
+    "year": "2002",
     "status": "read",
     "categories": [
       "Architecture",
@@ -199,6 +213,7 @@
     "authors": [
       "Eric Elliott"
     ],
+    "year": "2018",
     "status": "read",
     "categories": [
       "Functional programming"
@@ -212,6 +227,7 @@
     "authors": [
       "Russ Olsen"
     ],
+    "year": "2007",
     "status": "read",
     "categories": [
       "Design patterns"
@@ -226,6 +242,7 @@
       "Andrew Hunt",
       "David Thomas"
     ],
+    "year": "2019",
     "status": "read",
     "categories": [
       "Craftsmanship"
@@ -239,6 +256,7 @@
     "authors": [
       "Kent Beck"
     ],
+    "year": "2002",
     "status": "want-to-read",
     "categories": [
       "Testing",
@@ -254,6 +272,7 @@
     "authors": [
       "Tom DeMarco"
     ],
+    "year": "2002",
     "status": "want-to-read",
     "categories": [
       "Project management"
@@ -267,6 +286,7 @@
     "authors": [
       "Tom DeMarco"
     ],
+    "year": "1997",
     "status": "want-to-read",
     "categories": [
       "Project management"
@@ -280,6 +300,7 @@
     "authors": [
       "Tom DeMarco"
     ],
+    "year": "1982",
     "status": "want-to-read",
     "categories": [
       "Project management"
@@ -293,6 +314,7 @@
     "authors": [
       "Tom DeMarco"
     ],
+    "year": "1979",
     "status": "want-to-read",
     "categories": [
       "Requirements & analysis",
@@ -307,6 +329,7 @@
     "authors": [
       "Mike Cohn"
     ],
+    "year": "2004",
     "status": "want-to-read",
     "categories": [
       "Agile",
@@ -322,6 +345,7 @@
       "Jez Humble",
       "David Farley"
     ],
+    "year": "2010",
     "status": "want-to-read",
     "categories": [
       "Delivery"
@@ -335,6 +359,7 @@
     "authors": [
       "Bertrand Meyer"
     ],
+    "year": "2000",
     "status": "want-to-read",
     "categories": [
       "Object-oriented design"
@@ -349,6 +374,7 @@
       "Steve Freeman",
       "Nat Pryce"
     ],
+    "year": "2009",
     "status": "want-to-read",
     "categories": [
       "Testing",
@@ -363,6 +389,7 @@
     "authors": [
       "Grady Booch"
     ],
+    "year": "1993",
     "status": "want-to-read",
     "categories": [
       "Object-oriented design"
@@ -376,6 +403,7 @@
     "authors": [
       "Sam Newman"
     ],
+    "year": "2015",
     "status": "want-to-read",
     "categories": [
       "Microservices",
@@ -390,6 +418,7 @@
     "authors": [
       "Ivar Jacobson"
     ],
+    "year": "1992",
     "status": "want-to-read",
     "categories": [
       "Object-oriented design",
@@ -404,6 +433,7 @@
     "authors": [
       "Meilir Page-Jones"
     ],
+    "year": "1995",
     "status": "want-to-read",
     "categories": [
       "Object-oriented design"
@@ -418,13 +448,14 @@
       "Robert C. Martin",
       "Micah Martin"
     ],
+    "year": "2006",
     "status": "want-to-read",
     "categories": [
       "Agile",
       "Object-oriented design"
     ],
     "url": "https://www.amazon.com/dp/0131857258",
-    "isbn": "9780132055109"
+    "isbn": "9780131857254"
   },
   {
     "title": "Functional Design: Principles, Patterns, and Practices",
@@ -432,12 +463,14 @@
     "authors": [
       "Robert C. Martin"
     ],
+    "year": "2023",
     "status": "want-to-read",
     "categories": [
       "Functional programming",
       "Craftsmanship"
     ],
-    "url": "https://www.amazon.com/dp/B0DFMSV79P"
+    "url": "https://www.amazon.com/dp/B0DFMSV79P",
+    "isbn": "9780138176471"
   },
   {
     "title": "FIT for Developing Software",
@@ -446,6 +479,7 @@
       "Rick Mugridge",
       "Ward Cunningham"
     ],
+    "year": "2005",
     "status": "want-to-read",
     "categories": [
       "Testing",
@@ -461,6 +495,7 @@
       "Edward Yourdon",
       "Larry L. Constantine"
     ],
+    "year": "1978",
     "status": "want-to-read",
     "categories": [
       "Software engineering"
@@ -474,6 +509,7 @@
     "authors": [
       "Robert C. Martin"
     ],
+    "year": "1995",
     "status": "want-to-read",
     "categories": [
       "Object-oriented design"
@@ -489,6 +525,7 @@
       "Paul Clements",
       "Rick Kazman"
     ],
+    "year": "2003",
     "status": "want-to-read",
     "categories": [
       "Architecture"
@@ -502,6 +539,7 @@
     "authors": [
       "Martin Fowler"
     ],
+    "year": "1996",
     "status": "want-to-read",
     "categories": [
       "Design patterns",
@@ -516,6 +554,7 @@
     "authors": [
       "Steve McConnell"
     ],
+    "year": "2006",
     "status": "want-to-read",
     "categories": [
       "Project management"
@@ -529,6 +568,7 @@
     "authors": [
       "Paolo Perrotta"
     ],
+    "year": "2010",
     "status": "read",
     "categories": [
       "Ruby"
@@ -542,6 +582,7 @@
     "authors": [
       "Charles Petzold"
     ],
+    "year": "2008",
     "status": "want-to-read",
     "categories": [
       "Computer science",
@@ -556,6 +597,7 @@
     "authors": [
       "Charles Petzold"
     ],
+    "year": "2022",
     "status": "want-to-read",
     "categories": [
       "Computer science",
@@ -570,6 +612,7 @@
     "authors": [
       "Sam Newman"
     ],
+    "year": "2019",
     "status": "want-to-read",
     "categories": [
       "Microservices",
@@ -584,6 +627,7 @@
     "authors": [
       "Michael T. Nygard"
     ],
+    "year": "2018",
     "status": "want-to-read",
     "categories": [
       "Delivery",
@@ -600,6 +644,7 @@
       "Gerald Jay Sussman",
       "Julie Sussman"
     ],
+    "year": "1996",
     "status": "want-to-read",
     "categories": [
       "Computer science",
@@ -614,6 +659,7 @@
     "authors": [
       "Frederick P. Brooks Jr."
     ],
+    "year": "2010",
     "status": "want-to-read",
     "categories": [
       "Software engineering"
@@ -627,6 +673,7 @@
     "authors": [
       "Frederick P. Brooks Jr."
     ],
+    "year": "1995",
     "status": "read",
     "categories": [
       "Software engineering",
@@ -642,13 +689,14 @@
     "authors": [
       "Michael C. Feathers"
     ],
+    "year": "2004",
     "status": "want-to-read",
     "categories": [
       "Craftsmanship",
       "Testing"
     ],
     "url": "https://www.amazon.com/dp/0131177052",
-    "isbn": "9780132931755"
+    "isbn": "9780131177055"
   },
   {
     "title": "A Philosophy of Software Design",
@@ -656,6 +704,7 @@
     "authors": [
       "John Ousterhout"
     ],
+    "year": "2018",
     "status": "want-to-read",
     "categories": [
       "Craftsmanship",
@@ -672,6 +721,7 @@
       "Edsger W. Dijkstra",
       "C. A. R. Hoare"
     ],
+    "year": "1972",
     "status": "want-to-read",
     "categories": [
       "Computer science",
@@ -686,6 +736,7 @@
     "authors": [
       "David Farley"
     ],
+    "year": "2021",
     "status": "want-to-read",
     "categories": [
       "Software engineering",
@@ -700,6 +751,7 @@
     "authors": [
       "Martin Kleppmann"
     ],
+    "year": "2017",
     "status": "want-to-read",
     "categories": [
       "Data systems",
@@ -715,6 +767,7 @@
       "Martin Fowler",
       "Rebecca Parsons"
     ],
+    "year": "2010",
     "status": "want-to-read",
     "categories": [
       "Software engineering"
@@ -729,6 +782,7 @@
       "Mary Poppendieck",
       "Tom Poppendieck"
     ],
+    "year": "2006",
     "status": "want-to-read",
     "categories": [
       "Agile"
@@ -742,6 +796,7 @@
     "authors": [
       "Robert C. Martin"
     ],
+    "year": "2002",
     "status": "want-to-read",
     "categories": [
       "Agile",
@@ -757,6 +812,7 @@
     "authors": [
       "Kent Beck"
     ],
+    "year": "2023",
     "status": "read",
     "categories": [
       "Craftsmanship"
@@ -770,6 +826,7 @@
     "authors": [
       "Alex Petrov"
     ],
+    "year": "2019",
     "status": "want-to-read",
     "categories": [
       "Data systems"
@@ -783,6 +840,7 @@
     "authors": [
       "Aditya Y. Bhargava"
     ],
+    "year": "2016",
     "status": "want-to-read",
     "categories": [
       "Computer science"
